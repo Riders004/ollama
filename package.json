@@ -1,0 +1,14 @@
+{
+  "name": "ollama-express-api",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "setup": "node setup.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "ollama": "^0.5.1"
+  }
+}
